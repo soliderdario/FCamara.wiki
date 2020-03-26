@@ -1,8 +1,9 @@
-1. Configure a ConnectionString  do banco de dados no appsetting.json.
+1. Configure a ConnectionString  do banco de dados no appsettings.json.
 
 2. Na camada 01- Application selecione o projeto Super.Digital.WebAPI
-* Abre o command line 
-* execute essa linha para criar o banco de dados 
- * `dotnet ef migrations database update --project ../super.digital.data --context SuperDigitalDbContext`
+* Click com o botão direito sobre o projeto
+* Selecione o menu `Open Command Line/Default`
+* Execute essa linha para criar o banco de dados 
+* `dotnet ef migrations database update --project ../super.digital.data --context SuperDigitalDbContext`
 
 
